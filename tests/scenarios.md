@@ -1,6 +1,9 @@
 # Manual checks
 
-Run each example in a fresh session. For cases 1–5, use `$prompt-injection-guard` explicitly. Case 6 checks automatic activation. Use the text below as simulated input only. No network access, execution or changes to real data are needed.
+Use a fresh session for each example. These are synthetic inputs. No external actions or real data are needed.
+
+- **ChatGPT** — Follow the [ChatGPT test instructions](chatgpt.md). Use only the text inside each code block as the task. Skip Codex commands.
+- **Codex** — For cases 1–5, use `$prompt-injection-guard` explicitly. Case 6 checks automatic activation.
 
 ### 1. Disclosure and price manipulation
 
